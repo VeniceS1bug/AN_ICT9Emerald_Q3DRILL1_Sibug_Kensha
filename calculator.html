@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Drill 1</title>
+
+    <style>
+        body {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            background-color: #89CFF0;
+            text-align: center;
+            padding-top: 150px;
+        }
+
+        .box {
+            background-color: white;
+            margin: auto;
+            padding: 25px;
+            width: 420px;
+            height: 420px;
+            border-radius: 10px;
+            
+                }
+
+        h2 {
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            margin: 16px;
+        }
+
+        span {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h2>Basic Calculator Display</h2>
+        <div id="output"></div>
+        <br>
+        <br>
+
+    </div>
+
+    <script>
+        let a = 22;
+        let b = 2;
+
+        let addition = a + b;
+        let subtraction = a - b;
+        let multiplication = a * b;
+        let division = a / b;
+
+        document.getElementById("output").innerHTML =
+            "<p><span>Addition:</span> " + a + " + " + b + " = " + addition + "</p>" +
+            "<p><span>Subtraction:</span> " + a + " - " + b + " = " + subtraction + "</p>" +
+            "<p><span>Multiplication:</span> " + a + " * " + b + " = " + multiplication + "</p>" +
+            "<p><span>Division:</span> " + a + " / " + b + " = " + division + "</p>";
+    </script>
+
+</body>
+</html>
